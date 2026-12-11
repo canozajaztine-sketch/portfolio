@@ -10,6 +10,29 @@ if (profilePhoto && portraitFrame) {
   });
 }
 
+const navToggle = document.getElementById('navToggle');
+const mainNav = document.getElementById('mainNav');
+
+if (navToggle && mainNav) {
+  const closeMenu = () => {
+    mainNav.classList.remove('is-open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  };
+
+  navToggle.addEventListener('click', () => {
+    const isOpen = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', String(isOpen));
+  });
+
+  mainNav.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', closeMenu);
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') closeMenu();
+  });
+}
+
 const copyEmailBtn = document.getElementById('copyEmailBtn');
 if (copyEmailBtn) {
   copyEmailBtn.addEventListener('click', async () => {
@@ -26,39 +49,3 @@ if (copyEmailBtn) {
     }
   });
 }
-
-
-// Ensure live screenshot previews fall back cleanly if an external screenshot endpoint fails or returns a blank placeholder
-document.querySelectorAll('.project-visual').forEach((card) => {
-  const domainEl = card.querySelector('.browser-top small');
-  if (!domainEl) return;
-  const text = domainEl.textContent.trim();
-  if (!text.includes('.')) return;
-  const cleanDomain = text.split(' ')[0];
-  const url = cleanDomain.startsWith('http') ? cleanDomain : `https://${cleanDomain}/`;
-  const localMap = {
-    'websitedesigners.com.au': 'assets/websitedesigners.jpg',
-    'bpd.warrendigital.com.au': 'assets/bpd.jpg',
-    'outdoorlivinghq.com.au': 'assets/outdoorlivinghq.jpg',
-    'uniquepergolas.com.au': 'assets/uniquepergolas.jpg',
-    'majesticglass.com.au': 'assets/majesticglass.jpg',
-    'monacoelectrical.au': 'assets/monacoelectrical.jpg',
-    'highdentalimplantsmelbourne.com.au': 'assets/highdental.jpg'
-  };
-  if (localMap[cleanDomain]) {
-    const img = new Image();
-    img.onload = () => {
-      card.style.setProperty('--project-image', `url('${localMap[cleanDomain]}')`);
-    };
-    img.onerror = () => {
-      const mshot = new Image();
-      mshot.onload = () => {
-        if (mshot.naturalWidth > 400) {
-          card.style.setProperty('--project-image', `url('${mshot.src}')`);
-        }
-      };
-      mshot.src = `https://s.wordpress.com/mshots/v1/${encodeURIComponent(url)}?w=1280`;
-    };
-    img.src = localMap[cleanDomain];
-  }
-});

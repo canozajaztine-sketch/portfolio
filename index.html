@@ -6,6 +6,31 @@
   <meta name="description" content="Jaztine Canoza — WordPress, WooCommerce & Technical SEO Specialist. Full website builds, dynamic product catalogues, custom quote drawers, and technical SEO audits." />
   <meta name="theme-color" content="#163c34" />
   <title>Jaztine Canoza | WordPress, WooCommerce &amp; Technical SEO Specialist</title>
+  <link rel="canonical" href="https://canozajaztine-sketch.github.io/portfolio/" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Jaztine Canoza Portfolio" />
+  <meta property="og:url" content="https://canozajaztine-sketch.github.io/portfolio/" />
+  <meta property="og:title" content="Jaztine Canoza | WordPress, WooCommerce &amp; Technical SEO Specialist" />
+  <meta property="og:description" content="WordPress, WooCommerce &amp; Technical SEO Specialist. Full website builds, dynamic product catalogues, custom quote drawers, and technical SEO audits." />
+  <meta property="og:image" content="https://canozajaztine-sketch.github.io/portfolio/assets/jaztine-profile.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jaztine Canoza | WordPress, WooCommerce &amp; Technical SEO Specialist" />
+  <meta name="twitter:description" content="WordPress, WooCommerce &amp; Technical SEO Specialist. Full website builds, dynamic product catalogues, custom quote drawers, and technical SEO audits." />
+  <meta name="twitter:image" content="https://canozajaztine-sketch.github.io/portfolio/assets/jaztine-profile.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jaztine Canoza",
+    "jobTitle": "Web Developer & WordPress Specialist",
+    "url": "https://canozajaztine-sketch.github.io/portfolio/",
+    "email": "mailto:r.jaztinecanoza@gmail.com",
+    "sameAs": [
+      "https://github.com/canozajaztine-sketch"
+    ]
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -15,7 +40,13 @@
   <header class="site-header">
     <div class="container nav-wrap">
       <a href="#top" class="brand" aria-label="Jaztine Canoza home">Jaztine<span>.</span></a>
-      <nav aria-label="Main navigation">
+      <div class="nav-controls">
+        <a href="#contact" class="nav-cta nav-cta-mobile">Let's Talk</a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav id="mainNav" aria-label="Main navigation">
         <a href="#work">Work</a>
         <a href="#seo-audits">SEO Audits</a>
         <a href="#skills">Skills</a>
@@ -36,7 +67,7 @@
           <p class="hero-copy">I’m <strong>Jaztine Canoza</strong>, a web developer and WordPress specialist from the Philippines. I build websites from scratch, scale dynamic WooCommerce &amp; Elementor product catalogues, and execute technical &amp; on-page SEO audits across live client sites.</p>
           <div class="hero-actions">
             <a href="#work" class="btn btn-primary">View My Work</a>
-            <a href="assets/Jaztine-R-Canoza_CV.pdf" target="_blank" rel="noopener" class="btn btn-outline">View CV</a>
+            <a href="assets/Jaztine-R-Canoza_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View CV</a>
           </div>
           <div class="hero-meta" aria-label="Quick profile">
             <div><strong>WordPress &amp; WooCommerce</strong><span>Full Builds, Dynamic Templates &amp; Stores</span></div>
@@ -88,86 +119,68 @@
 
           <div class="projects-grid">
             <article class="project-card project-featured">
-              <a class="project-visual websitedesigners" href="https://websitedesigners.com.au/" target="_blank" rel="noopener" aria-label="Open Website Designers Australia website">
+              <a class="project-visual websitedesigners" href="https://websitedesigners.com.au/" target="_blank" rel="noopener noreferrer" aria-label="Open Website Designers Australia website">
                 <div class="browser-top"><span></span><span></span><span></span><small>websitedesigners.com.au</small></div>
-                <div class="visual-content">
-                  <span class="visual-kicker">END-TO-END AGENCY BUILD &amp; LAUNCH</span>
-                  <strong>Website Designers</strong>
-                  <p>Built from scratch with GST pricing toggles, interactive portfolio filters, blog templates, and GoDaddy-to-Hostinger SSL launch.</p>
-                </div>
               </a>
               <div class="project-copy">
                 <p class="project-type">BUILT FROM SCRATCH</p>
-                <h3>Website Designers Australia</h3>
+                <h4>Website Designers Australia</h4>
                 <p>Full agency website built from the ground up — including global design systems, three-tier pricing cards with a live GST toggle, a filterable HTML/CSS/JS portfolio gallery (Gallery &amp; Index views), multi-step reCAPTCHA V3 enquiry flows, and blog templates.</p>
                 <div class="project-role">
                   <strong>My Role:</strong> End-to-end WordPress/Elementor build, custom JS pricing/portfolio tools, GoDaddy-to-Hostinger DNS &amp; SSL setup, Yoast SEO, and 38-URL migration QA.
                 </div>
                 <div class="tags"><span>Full Build</span><span>Custom HTML/CSS/JS</span><span>GST Calculator</span><span>DNS &amp; SSL Launch</span></div>
-                <a href="https://websitedesigners.com.au/" target="_blank" rel="noopener" class="text-link">View live website ↗</a>
+                <a href="https://websitedesigners.com.au/" target="_blank" rel="noopener noreferrer" class="text-link">View live website ↗</a>
               </div>
             </article>
+          </div>
 
+          <div class="projects-grid projects-grid-3">
             <article class="project-card">
-              <a class="project-visual bpd" href="https://bpd.warrendigital.com.au/" target="_blank" rel="noopener" aria-label="Open BPD website">
-                <div class="browser-top"><span></span><span></span><span></span><small>bpd.warrendigital.com.au</small></div>
-                <div class="visual-content">
-                  <span class="visual-kicker">DYNAMIC 133-PRODUCT CATALOGUE</span>
-                  <strong>BPD (Bulk Print Deals)</strong>
-                  <p>Design-to-live build featuring 60 dynamic ACF fields per product and a two-step contextual quote drawer.</p>
-                </div>
+              <a class="project-visual bpd" href="https://bulkprintdeals.com.au/" target="_blank" rel="noopener noreferrer" aria-label="Open BPD (Bulk Print Deals) website">
+                <div class="browser-top"><span></span><span></span><span></span><small>bulkprintdeals.com.au</small></div>
               </a>
               <div class="project-copy">
                 <p class="project-type">BUILT FROM SCRATCH</p>
-                <h3>BPD</h3>
+                <h4>BPD</h4>
                 <p>Large-scale B2B print catalogue built from design mockups with live product search, reusable single-product Elementor templates mapped across 133 products (60 dynamic fields each), and a smart two-step contextual quote popup.</p>
                 <div class="project-role">
                   <strong>My Role:</strong> Design-to-live page architecture, dynamic ACF/Elementor template rollout across 133 products, two-step quote drawer logic, Yoast metadata across 151 routes, and 152-route staging QA.
                 </div>
                 <div class="tags"><span>Design to Live</span><span>133 Dynamic Products</span><span>2-Step Quote Drawer</span><span>152-Route QA</span></div>
-                <a href="https://bulkprintdeals.com.au/" target="_blank" rel="noopener" class="text-link">View live website ↗</a>
+                <a href="https://bulkprintdeals.com.au/" target="_blank" rel="noopener noreferrer" class="text-link">View live website ↗</a>
               </div>
             </article>
 
             <article class="project-card">
-              <a class="project-visual newlight" href="https://newlightcity.org/" target="_blank" rel="noopener" aria-label="Open New Light City Church website">
+              <a class="project-visual newlight" href="https://newlightcity.org/" target="_blank" rel="noopener noreferrer" aria-label="Open New Light City Church website">
                 <div class="browser-top"><span></span><span></span><span></span><small>newlightcity.org</small></div>
-                <div class="visual-content">
-                  <span class="visual-kicker">CHURCH &amp; COMMUNITY</span>
-                  <strong>New Light City Church</strong>
-                  <p>A welcoming digital experience for visitors, families, ministries, and events.</p>
-                </div>
               </a>
               <div class="project-copy">
                 <p class="project-type">BUILT FROM SCRATCH</p>
-                <h3>New Light City Church</h3>
+                <h4>New Light City Church</h4>
                 <p>A visitor-focused church website with clear pathways for planning a visit, exploring ministries, watching messages, viewing events, and getting connected.</p>
                 <div class="project-role">
                   <strong>My Role:</strong> Full WordPress &amp; Elementor build, custom page architecture, responsive mobile styling, and performance optimization.
                 </div>
                 <div class="tags"><span>WordPress</span><span>Elementor</span><span>Responsive UI</span><span>Full Build</span></div>
-                <a href="https://newlightcity.org/" target="_blank" rel="noopener" class="text-link">View live website ↗</a>
+                <a href="https://newlightcity.org/" target="_blank" rel="noopener noreferrer" class="text-link">View live website ↗</a>
               </div>
             </article>
 
             <article class="project-card">
-              <a class="project-visual rsvp" href="https://canozajaztine-sketch.github.io/RSVP/" target="_blank" rel="noopener" aria-label="Open Event RSVP System live demo">
+              <a class="project-visual rsvp" href="https://canozajaztine-sketch.github.io/RSVP/" target="_blank" rel="noopener noreferrer" aria-label="Open Event RSVP System live demo">
                 <div class="browser-top"><span></span><span></span><span></span><small>canozajaztine-sketch.github.io/RSVP</small></div>
-                <div class="visual-content">
-                  <span class="visual-kicker">CUSTOM WEB APP</span>
-                  <strong>Event RSVP &amp; Memories App</strong>
-                  <p>Custom front-end microsite with countdown, attire guide, RSVP flow, and Google Drive memories upload.</p>
-                </div>
               </a>
               <div class="project-copy">
                 <p class="project-type">BUILT FROM SCRATCH</p>
-                <h3>Event RSVP &amp; Memories App</h3>
+                <h4>Event RSVP &amp; Memories App</h4>
                 <p>A bespoke event web application featuring a live countdown, interactive dress code guide, guided RSVP form, and a Cloudflare Worker + Google Drive photo upload backend.</p>
                 <div class="project-role">
                   <strong>My Role:</strong> End-to-end UI design, custom HTML/CSS/JavaScript interactivity, and serverless backend integration.
                 </div>
                 <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Cloudflare Worker</span></div>
-                <a href="https://canozajaztine-sketch.github.io/RSVP/" target="_blank" rel="noopener" class="text-link">View live demo ↗</a>
+                <a href="https://canozajaztine-sketch.github.io/RSVP/" target="_blank" rel="noopener noreferrer" class="text-link">View live demo ↗</a>
               </div>
             </article>
           </div>
@@ -183,176 +196,151 @@
 
           <div class="projects-grid">
             <article class="project-card">
-              <a class="project-visual outdoorliving" href="https://outdoorlivinghq.com.au/" target="_blank" rel="noopener" aria-label="Open Outdoor Living HQ website">
+              <a class="project-visual outdoorliving" href="https://outdoorlivinghq.com.au/" target="_blank" rel="noopener noreferrer" aria-label="Open Outdoor Living HQ website">
                 <div class="browser-top"><span></span><span></span><span></span><small>outdoorlivinghq.com.au</small></div>
-                <div class="visual-content">
-                  <span class="visual-kicker">WOOCOMMERCE, BANNERS &amp; SCHEMA</span>
-                  <strong>Outdoor Living HQ</strong>
-                  <p>21-product content &amp; Playwright QA, 7 Black Friday HTML/CSS banners, shipping rules, and Rich Results schema.</p>
-                </div>
               </a>
               <div class="project-copy">
                 <p class="project-type">CLIENT WEBSITE WORKED ON</p>
-                <h3>Outdoor Living HQ</h3>
+                <h4>Outdoor Living HQ</h4>
                 <p>Australian outdoor living WooCommerce store enhanced across 21+ fire pit and pizza oven products, seven responsive Black Friday category banners, free-shipping rules, and Google Rich Results structured data.</p>
                 <div class="project-role">
                   <strong>My Contributions:</strong> WooCommerce shipping &amp; brand filters, 7 responsive Black Friday HTML/CSS category headers, 21-product Playwright desktop/mobile QA, Rich Results validation, and SEO indexing.
                 </div>
                 <div class="tags"><span>WooCommerce</span><span>Black Friday Banners</span><span>Rich Results Schema</span><span>Playwright QA</span></div>
-                <a href="https://outdoorlivinghq.com.au/" target="_blank" rel="noopener" class="text-link">View live website ↗</a>
+                <a href="https://outdoorlivinghq.com.au/" target="_blank" rel="noopener noreferrer" class="text-link">View live website ↗</a>
               </div>
             </article>
 
             <article class="project-card">
-              <a class="project-visual uniquepergolas" href="https://uniquepergolas.com.au/" target="_blank" rel="noopener" aria-label="Open Unique Pergolas website">
-                <img class="visual-bg-img" src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Funiquepergolas.com.au%2F?w=1280&h=960" alt="Unique Pergolas Homepage Preview" loading="lazy" onerror="this.style.display='none'" />
+              <a class="project-visual uniquepergolas" href="https://uniquepergolas.com.au/" target="_blank" rel="noopener noreferrer" aria-label="Open Unique Pergolas website">
                 <div class="browser-top"><span></span><span></span><span></span><small>uniquepergolas.com.au</small></div>
-                <div class="visual-content">
-                  <span class="visual-kicker">WPBAKERY REVAMP &amp; SEO</span>
-                  <strong>Unique Pergolas</strong>
-                  <p>Geelong homepage redesign, custom JS warranty video player, 34 Yoast meta updates, and 301 loop fixes.</p>
-                </div>
               </a>
               <div class="project-copy">
                 <p class="project-type">CLIENT WEBSITE WORKED ON</p>
-                <h3>Unique Pergolas</h3>
+                <h4>Unique Pergolas</h4>
                 <p>Redesigned the Geelong landing page in WPBakery with a dark-navy gradient hero, custom JavaScript Play/Pause warranty video strip, four-column pergola range cards, and comprehensive Yoast SEO cleanup.</p>
                 <div class="project-role">
                   <strong>My Contributions:</strong> WPBakery page revamp &amp; custom JS video controls, 34 Yoast SEO titles/descriptions, 301 redirect loop resolution, H1 cleanup, and LiteSpeed Cache audit.
                 </div>
                 <div class="tags"><span>WPBakery Revamp</span><span>Custom JS Video</span><span>Yoast SEO</span><span>301 Redirects</span></div>
-                <a href="https://uniquepergolas.com.au/" target="_blank" rel="noopener" class="text-link">View live website ↗</a>
+                <a href="https://uniquepergolas.com.au/" target="_blank" rel="noopener noreferrer" class="text-link">View live website ↗</a>
               </div>
             </article>
 
             <article class="project-card">
-              <a class="project-visual reno360" href="https://reno360.com.au/" target="_blank" rel="noopener" aria-label="View Reno 360 Quote Drawer work">
-                <div class="browser-top"><span></span><span></span><span></span><small>Reno 360 • Elementor Pro &amp; JS</small></div>
-                <div class="visual-content">
-                  <span class="visual-kicker">CUSTOM QUOTE DRAWER &amp; CASE STUDY</span>
-                  <strong>Reno 360</strong>
-                  <p>Native Elementor Pro quote drawer with package preselection, live summary sync, and keyboard controls.</p>
+              <a class="project-visual reno360" href="https://reno360.com.au/" target="_blank" rel="noopener noreferrer" aria-label="Open Reno 360 website">
+                <div class="browser-top"><span></span><span></span><span></span><small>reno360.com.au</small></div>
+                <div class="quote-drawer-preview" aria-hidden="true">
+                  <div class="qd-shell">
+                    <div class="qd-head">
+                      <span>ELEMENTOR PRO • POPUP 510</span>
+                      <strong>Interactive Quote Drawer</strong>
+                    </div>
+                    <div class="qd-pills">
+                      <span class="active">Selected Package</span>
+                      <span>Live Summary Sync</span>
+                      <span>1-Click Reset</span>
+                    </div>
+                    <div class="qd-summary">
+                      <div><small>Synced Selection</small><strong>Bathroom Renovation Package</strong></div>
+                      <span>Keyboard Accessible ↵</span>
+                    </div>
+                  </div>
                 </div>
               </a>
               <div class="project-copy">
                 <p class="project-type">CLIENT WEBSITE WORKED ON</p>
-                <h3>Reno 360</h3>
+                <h4>Reno 360</h4>
                 <p>Engineered an interactive Elementor Pro quote drawer featuring automatic package preselection, dropdown-to-summary synchronization, one-click reset, and accessible keyboard navigation.</p>
                 <div class="project-role">
                   <strong>My Contributions:</strong> Built native Elementor Pro quote drawer (Popup 510) with custom JavaScript state sync, responsive spacing, and portfolio case study page.
                 </div>
                 <div class="tags"><span>Elementor Pro</span><span>Custom JavaScript</span><span>Interactive Quote Drawer</span><span>Responsive UI</span></div>
-                <a href="#contact" class="text-link">Ask about custom quote flows →</a>
+                <a href="https://reno360.com.au/" target="_blank" rel="noopener noreferrer" class="text-link">View live website ↗</a>
               </div>
             </article>
 
             <article class="project-card">
-              <a class="project-visual majesticglass" href="https://majesticglass.com.au/" target="_blank" rel="noopener" aria-label="Open Majestic Glass website">
+              <a class="project-visual majesticglass" href="https://majesticglass.com.au/" target="_blank" rel="noopener noreferrer" aria-label="Open Majestic Glass website">
                 <div class="browser-top"><span></span><span></span><span></span><small>majesticglass.com.au</small></div>
-                <div class="visual-content">
-                  <span class="visual-kicker">NEW CASE STUDY &amp; RANK MATH SEO</span>
-                  <strong>Majestic Glass</strong>
-                  <p>Art Gallery of NSW project page, 7 standardized URLs with Rank Math 301s, and accessibility fixes.</p>
-                </div>
               </a>
               <div class="project-copy">
                 <p class="project-type">CLIENT WEBSITE WORKED ON</p>
-                <h3>Majestic Glass</h3>
+                <h4>Majestic Glass</h4>
                 <p>Built the Art Gallery of NSW mirror installation project showcase with galleries, awards, and FAQs, while standardizing URLs and permanent redirects across seven project pages.</p>
                 <div class="project-role">
                   <strong>My Contributions:</strong> New project page build, 7 Rank Math 301 redirects &amp; URL standardization, XML sitemap/canonical verification, and ARIA/alt-text accessibility updates.
                 </div>
                 <div class="tags"><span>New Pages</span><span>Rank Math 301s</span><span>XML Sitemap</span><span>Accessibility</span></div>
-                <a href="https://majesticglass.com.au/" target="_blank" rel="noopener" class="text-link">View live website ↗</a>
+                <a href="https://majesticglass.com.au/" target="_blank" rel="noopener noreferrer" class="text-link">View live website ↗</a>
               </div>
             </article>
 
             <article class="project-card">
-              <a class="project-visual monacoelectrical" href="https://monacoelectrical.au/" target="_blank" rel="noopener" aria-label="Open Monaco Electrical website">
+              <a class="project-visual monacoelectrical" href="https://monacoelectrical.au/" target="_blank" rel="noopener noreferrer" aria-label="Open Monaco Electrical website">
                 <div class="browser-top"><span></span><span></span><span></span><small>monacoelectrical.au</small></div>
-                <div class="visual-content">
-                  <span class="visual-kicker">NEW PAGES &amp; SEO</span>
-                  <strong>Monaco Electrical</strong>
-                  <p>New electrical service pages and local on-page SEO enhancements.</p>
-                </div>
               </a>
               <div class="project-copy">
                 <p class="project-type">CLIENT WEBSITE WORKED ON</p>
-                <h3>Monaco Electrical</h3>
+                <h4>Monaco Electrical</h4>
                 <p>Electrical services website strengthened with new targeted landing pages, structured service sections, and clean on-page SEO formatting.</p>
                 <div class="project-role">
-                  <strong>My Contributions:</strong> New page builds and on-page SEO optimization.
+                  <strong>My Contributions:</strong> Built new WordPress service landing pages, structured local service sections, and applied on-page SEO headings and metadata formatting.
                 </div>
                 <div class="tags"><span>New Pages</span><span>WordPress</span><span>On-Page SEO</span></div>
-                <a href="https://monacoelectrical.au/" target="_blank" rel="noopener" class="text-link">View live website ↗</a>
+                <a href="https://monacoelectrical.au/" target="_blank" rel="noopener noreferrer" class="text-link">View live website ↗</a>
               </div>
             </article>
 
             <article class="project-card">
-              <a class="project-visual highdental" href="https://highdentalimplantsmelbourne.com.au/" target="_blank" rel="noopener" aria-label="Open High Dental Implants Melbourne website">
+              <a class="project-visual highdental" href="https://highdentalimplantsmelbourne.com.au/" target="_blank" rel="noopener noreferrer" aria-label="Open High Dental Implants Melbourne website">
                 <div class="browser-top"><span></span><span></span><span></span><small>highdentalimplantsmelbourne.com.au</small></div>
-                <div class="visual-content">
-                  <span class="visual-kicker">HEALTHCARE PAGE REVAMP</span>
-                  <strong>High Dental Implants Melbourne</strong>
-                  <p>Modernized page layout and patient-friendly visual hierarchy.</p>
-                </div>
               </a>
               <div class="project-copy">
                 <p class="project-type">CLIENT WEBSITE WORKED ON</p>
-                <h3>High Dental Implants Melbourne</h3>
+                <h4>High Dental Implants Melbourne</h4>
                 <p>Dental implant clinic website refined with cleaner page layout structure, improved readability, and responsive mobile polish.</p>
                 <div class="project-role">
-                  <strong>My Contributions:</strong> Page revamp and responsive layout refinement.
+                  <strong>My Contributions:</strong> WordPress page layout revamp, clearer patient-facing content hierarchy, and cross-device responsive spacing polish.
                 </div>
                 <div class="tags"><span>Page Revamp</span><span>WordPress</span><span>Responsive UI</span></div>
-                <a href="https://highdentalimplantsmelbourne.com.au/" target="_blank" rel="noopener" class="text-link">View live website ↗</a>
+                <a href="https://highdentalimplantsmelbourne.com.au/" target="_blank" rel="noopener noreferrer" class="text-link">View live website ↗</a>
               </div>
             </article>
 
             <article class="project-card">
-              <a class="project-visual experthub" href="https://experthub.drillers.com/" target="_blank" rel="noopener" aria-label="Open ExpertHub website">
+              <a class="project-visual experthub" href="https://experthub.drillers.com/" target="_blank" rel="noopener noreferrer" aria-label="Open ExpertHub website">
                 <div class="browser-top"><span></span><span></span><span></span><small>experthub.drillers.com</small></div>
-                <div class="visual-content">
-                  <span class="visual-kicker">ENERGY &amp; EXPERTISE</span>
-                  <strong>ExpertHub by Drillers.com</strong>
-                  <p>Connecting organisations with specialist technical expertise.</p>
-                </div>
               </a>
               <div class="project-copy">
                 <p class="project-type">CLIENT WEBSITE WORKED ON</p>
-                <h3>ExpertHub by Drillers.com</h3>
+                <h4>ExpertHub by Drillers.com</h4>
                 <p>A professional industry platform helping oil, gas, energy, and industrial organisations connect with verified technical specialists.</p>
                 <div class="project-role">
-                  <strong>My Contributions:</strong> Front-end UI implementation, structured service layouts, and cross-device responsive refinement.
+                  <strong>My Contributions:</strong> Front-end UI implementation, structured specialist/service section layouts, and desktop-to-mobile responsive refinement.
                 </div>
                 <div class="tags"><span>Web UI</span><span>Industry Platform</span><span>Responsive</span></div>
-                <a href="https://experthub.drillers.com/" target="_blank" rel="noopener" class="text-link">View live website ↗</a>
+                <a href="https://experthub.drillers.com/" target="_blank" rel="noopener noreferrer" class="text-link">View live website ↗</a>
               </div>
             </article>
 
             <article class="project-card">
-              <a class="project-visual setters" href="https://safesetters.com/" target="_blank" rel="noopener" aria-label="Open Setters website">
+              <a class="project-visual setters" href="https://safesetters.com/" target="_blank" rel="noopener noreferrer" aria-label="Open Setters website">
                 <div class="browser-top"><span></span><span></span><span></span><small>safesetters.com</small></div>
-                <div class="visual-content">
-                  <span class="visual-kicker">HEALTH &amp; SAFETY</span>
-                  <strong>Setters</strong>
-                  <p>Training, consultancy, and safety culture services presented with clarity.</p>
-                </div>
               </a>
               <div class="project-copy">
                 <p class="project-type">CLIENT WEBSITE WORKED ON</p>
-                <h3>Setters</h3>
+                <h4>Setters</h4>
                 <p>Health and safety consultancy website structured around safety culture development, accredited training, consultancy, and case studies.</p>
                 <div class="project-role">
-                  <strong>My Contributions:</strong> WordPress theme customization, responsive layout structuring, and service page development.
+                  <strong>My Contributions:</strong> WordPress theme customization, responsive service &amp; training page templates, and clean content hierarchy across desktop and mobile.
                 </div>
                 <div class="tags"><span>WordPress</span><span>Service Website</span><span>Responsive</span></div>
-                <a href="https://safesetters.com/" target="_blank" rel="noopener" class="text-link">View live website ↗</a>
+                <a href="https://safesetters.com/" target="_blank" rel="noopener noreferrer" class="text-link">View live website ↗</a>
               </div>
             </article>
           </div>
         </div>
-        <p class="work-note">Homepage previews automatically load live site captures and support custom local overrides in <code>assets/</code>.</p>
       </div>
     </section>
 
@@ -414,7 +402,7 @@
 
           <article class="seo-card">
             <div class="seo-card-top">
-              <span class="seo-code">CLIENT: 7CPM</span>
+              <span class="seo-code">CLIENT: SERVICES &amp; LOCATIONS SITE</span>
               <span class="seo-tool">Yoast SEO • Elementor • WP Engine</span>
             </div>
             <h3>H1 Hierarchy, Sitemap &amp; HTTPS Cleanup</h3>
@@ -427,7 +415,7 @@
 
           <article class="seo-card">
             <div class="seo-card-top">
-              <span class="seo-code">CLIENT: PH</span>
+              <span class="seo-code">CLIENT: WORDPRESS CLIENT SITE</span>
               <span class="seo-tool">On-Page SEO • NitroPack</span>
             </div>
             <h3>Mixed-Content &amp; Asset Integrity Audit</h3>
@@ -439,7 +427,7 @@
 
           <article class="seo-card">
             <div class="seo-card-top">
-              <span class="seo-code">CLIENT: IS</span>
+              <span class="seo-code">CLIENT: LOCAL BUSINESS SITE</span>
               <span class="seo-tool">Yoast SEO • LiteSpeed Cache</span>
             </div>
             <h3>Title Tag &amp; External Link Audit</h3>
@@ -451,7 +439,7 @@
 
           <article class="seo-card">
             <div class="seo-card-top">
-              <span class="seo-code">CLIENT: SAU</span>
+              <span class="seo-code">CLIENT: AUSTRALIAN SERVICE SITE</span>
               <span class="seo-tool">SEOPress • LiteSpeed Cache</span>
             </div>
             <h3>Redirect Chain &amp; Sitemap Hygiene</h3>
@@ -550,8 +538,8 @@
             <h2>Experience, education, and technical background.</h2>
           </div>
           <div class="resume-actions">
-            <a href="assets/Jaztine-R-Canoza_CV.pdf" target="_blank" rel="noopener" class="btn btn-primary">View Full CV</a>
-            <a href="assets/Jaztine-R-Canoza_CV.pdf" download class="btn btn-outline">Download CV</a>
+            <a href="assets/Jaztine-R-Canoza_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Full CV</a>
+            <a href="assets/Jaztine-R-Canoza_CV.pdf" download="Jaztine-R-Canoza-CV.pdf" class="btn btn-outline">Download CV</a>
           </div>
         </div>
 
@@ -590,7 +578,7 @@
             <div class="resume-note">
               <strong>Want the full details?</strong>
               <p>Open the PDF version for complete project metrics, technical stack, and experience highlights.</p>
-              <a href="assets/Jaztine-R-Canoza_CV.pdf" target="_blank" rel="noopener" class="text-link">Open my CV ↗</a>
+              <a href="assets/Jaztine-R-Canoza_CV.pdf" target="_blank" rel="noopener noreferrer" class="text-link">Open my CV ↗</a>
             </div>
           </div>
         </div>
@@ -635,10 +623,10 @@
         <div class="contact-actions">
           <a href="mailto:r.jaztinecanoza@gmail.com" class="btn btn-light">Email Me</a>
           <button type="button" id="copyEmailBtn" class="btn btn-outline-light" data-email="r.jaztinecanoza@gmail.com">Copy Email</button>
-          <a href="https://wa.me/639325619394" target="_blank" rel="noopener" class="btn btn-light btn-whatsapp">WhatsApp Me</a>
-          <a href="assets/Jaztine-R-Canoza_CV.pdf" target="_blank" rel="noopener" class="btn btn-light">View CV</a>
+          <a href="https://wa.me/639325619394" target="_blank" rel="noopener noreferrer" class="btn btn-light btn-whatsapp">WhatsApp Me</a>
+          <a href="assets/Jaztine-R-Canoza_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-light">View CV</a>
         </div>
-        <p class="contact-hint"><span>Email:</span> r.jaztinecanoza@gmail.com &nbsp;•&nbsp; <span>WhatsApp:</span> +63 932 561 9394</p>
+        <p class="contact-hint"><span>Email:</span> r.jaztinecanoza@gmail.com &nbsp;•&nbsp; <span>WhatsApp:</span> +63 932 561 9394 &nbsp;•&nbsp; <span>GitHub:</span> <a href="https://github.com/canozajaztine-sketch" target="_blank" rel="noopener noreferrer">canozajaztine-sketch</a></p>
       </div>
     </section>
   </main>
@@ -651,8 +639,9 @@
       </div>
       <p>© <span id="year"></span> Jaztine Canoza</p>
       <div class="footer-links">
-        <a href="assets/Jaztine-R-Canoza_CV.pdf" target="_blank" rel="noopener">Resume</a>
-        <a href="https://wa.me/639325619394" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="assets/Jaztine-R-Canoza_CV.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+        <a href="https://github.com/canozajaztine-sketch" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://wa.me/639325619394" target="_blank" rel="noopener noreferrer">WhatsApp</a>
         <a href="#top">Back to top ↑</a>
       </div>
     </div>
